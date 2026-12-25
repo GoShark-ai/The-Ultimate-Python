@@ -1,0 +1,3 @@
+Python 2.0 was released on 16 October 2000
+featuring many new features such as list comprehensions, cycle-detecting garbage 
+collection, reference counting, and Unicode support.
